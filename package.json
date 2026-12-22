@@ -110,7 +110,7 @@
     "@effect/platform-node-shared": "4.0.0-rc.109",
     "diff": "9.0.0",
     "effect": "4.0.0-rc.109",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
     "@effect/tsgo": "^0.36.5",
